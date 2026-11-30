@@ -164,9 +164,11 @@ reference date:
   the last
 - an open range ends at the reference month, and that month counts
 - a year given without a month is read as that year's December
-- a four-digit number is a date only when it is part of a range, follows a
-  month name, or sits in an entry heading. Elsewhere it is a number, so
-  "managed 2000 servers" stays a count
+- a four-digit number is a date when it is part of a range, follows a month
+  name, follows "in", "since", "until" or "from", sits in an entry heading, or
+  stands alone on a line just under one. Elsewhere it is a number, so
+  "managed 2000 servers" stays a count. A year is never rounded: a rounded
+  year is a different, false year
 - degrees keep their duration but no decay hint, because the years since
   graduation are a direct stand-in for age
 
