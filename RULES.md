@@ -11,9 +11,10 @@ Sanitization Rules
    digits
 
 The goal is text that shows what the subject did without showing who they are.
-A capitalized word or phrase inside a sentence that is not on the product
-list and is not a name already known from the headings is treated as a name,
-and replaced with ``[pii]``. ``[pii]`` is the same in every journal and
+A capitalized word or phrase inside a sentence that no specific rule below
+claims (the product list, a name already known from the headings, an item
+Rule 1 keeps, a token from Rule 3) is treated as a name, and replaced with
+``[pii]``. This is the last step, so it only catches what is left. ``[pii]`` is the same in every journal and
 carries no gender or origin, so a wrong guess costs a word of evidence rather
 than adding a bias. How much evidence this removes is measured by the
 evidence-loss test in the scorecard spec.
@@ -26,8 +27,8 @@ Input
   are normalized after that.
 - Section names are matched without regard to case or trailing whitespace, so
   a renamed or reformatted section is still found.
-- The reference date for every decay hint is the submission date, passed in
-  with the document. The same document always gives the same output.
+- The reference date for every decay hint is the current date. Tests pass a
+  fixed reference date, so the same document always gives the same output.
 
 Tokens
 ------
@@ -43,9 +44,10 @@ Every redaction is replaced with a bracketed token:
 - ``[product-<id>]`` - a product or service belonging to an employer
 - ``[date-<decay>]`` - a single date
 - ``[datespanNNmo-<decay>]`` - a date range
+- ``[datespanNNmo]`` - the date range of a degree, with no decay hint (Rule 4)
 
-``<id>`` is four characters from ``[a-z0-9]``, drawn at random with the
-document's checksum as the seed. The ids carry no order, so they do not show
+``<id>`` is four characters from ``[a-z0-9]``, drawn at random with a hash of
+the normalized text as the seed, so LF and CRLF copies get the same ids. The ids carry no order, so they do not show
 how many entities came before, and the same document always gets the same
 ids, so tests stay repeatable. One entity holds one id throughout the
 document, and no two entities share an id; a draw that repeats an id is drawn
@@ -119,7 +121,9 @@ affiliation goes. Volunteer work at a recovery center keeps what the subject
 did, such as "peer support" or "community outreach", while the description of
 the organization and any wording that ties the subject to the condition are
 removed. A sentence in which the subject describes their own protected detail
-is removed whole.
+is removed whole. Nothing is left in place of what Rule 2 removes, not even a
+token, because a token there would itself show that something sensitive was
+removed.
 
 **Rule 3** - an organization the subject worked for or at is employed, and
 takes ``[employer-<id>]``; one that is only named takes ``[altorg-<id>]``:
@@ -151,7 +155,7 @@ reads as a technology or a tool:
 - matching is case-sensitive, so a lowercase descriptor is never absorbed
 
 **Rule 4** - dates become durations and decay hints, measured against the
-submission date:
+reference date:
 
 - ``under5yr`` - ended less than 60 months before the reference date
 - ``over5yr`` - ended 60 to 119 months before
@@ -171,7 +175,8 @@ submission date:
 - version numbers are handled first, by their own filter, and removed:
   "Python 3.11" becomes "Python". A version dates the work, and the oldest one
   in a journal points at when the career started
-- every other number keeps two significant digits, preserving separators and
-  decimal width
+- every other number is rounded to two significant digits, preserving
+  separators and decimal width: 84,950 becomes 85,000. Rounding, not cutting,
+  because cutting pushes every number down
 - the month count inside a date token is generated metadata, and is not
   reduced
