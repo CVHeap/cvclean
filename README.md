@@ -1,11 +1,12 @@
 CV Clean
 ========
 
-This project was developed for [CV Heap LLC](https://cvheap.net/) in order to
-ensure that any data seen by AI does not have any information that could
+This project was developed for [CV Heap LLC](https://cvheap.net/), to
+ensure that any data seen by ML/LLM does not have any information that could
 introduce any sort of hidden bias, without losing any important context.
 
-This allows us to focus on high quality matches without sacrificing privacy.
+This step immediately follows our abuse detection, ensuring redaction is
+performed prior to any other internal operation.
 
 Sanitization
 ------------
@@ -36,4 +37,7 @@ Python module:
 sanitized_content = cvclean.apply_filters(original_content)
 ```
 
-[[license](./LICENSE.txt)]
+License
+-------
+
+[[AGPLv3+](./LICENSE.txt)]
