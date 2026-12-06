@@ -17,6 +17,11 @@ def main():
     Process a command.
     '''
     options = parse_options()
+
+    # Adjust module settings
+    cvclean.ALL_FILTERS = options.filter_list.split(',')
+
+    # Return output with filters applied to input
     options.outfile.write(
         cvclean.apply_filters(options.infile.read()))
 
@@ -37,6 +42,13 @@ def parse_options():
         type=open,
         help='List of directories to scan (default: stdin)',
         default=sys.stdin)
+    parser.add_argument(
+        '-k', '--filters',
+        dest='filter_list',
+        action='store',
+        metavar='list',
+        help='Comma-separated list of filters to apply (default: <all>)',
+        default='pii,names,dates,numbers')
     parser.add_argument(
         '-o', '--output',
         dest='outfile',

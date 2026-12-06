@@ -9,16 +9,14 @@ import importlib
 
 # All supported and enabled filters, in the order they are applied
 ALL_FILTERS = [
-    'contacts',
-    'sentences',
-    'entities',
+    'pii',
     'names',
     'dates',
     'numbers',
 ]
 
 
-def apply_filters(blob):
+def apply_filters(blob, current_date = None):
     '''
     Return a text object with all filters applied.
     '''
