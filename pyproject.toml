@@ -6,8 +6,8 @@ build-backend = 'setuptools.build_meta'
 name = 'cvclean'
 version = '0.0.0'
 description = 'Remove potentially biasing PII/PHI from CVs without losing context'
-readme = 'README.md'
-license = 'GPL-3.0-or-later'
+readme = 'README.rst'
+license = 'AGPL-3.0-or-later'
 authors = [
     {name = 'CV Heap LLC'},
 ]

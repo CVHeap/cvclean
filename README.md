@@ -18,7 +18,7 @@ Sanitization
 5. Remove version numbers, then reduce every other number to two significant
    digits
 
-See [Sanitization Rules](./RULES.md) for complete details.
+See [Sanitization Rules](./RULES.rst) for complete details.
 
 Usage
 -----
@@ -35,6 +35,23 @@ python3 -m cvclean -i imaginary_input.txt
 Python module:
 ```python
 sanitized_content = cvclean.apply_filters(original_content)
+```
+
+Helper Script:
+```sh
+$ ./run -h
+Run helpful developer commands
+
+Usage: ./run <action> [options]
+
+Options:
+  -h            Print this help text and exit
+
+Actions:
+  dependencies  Install all runtime/test dependencies
+  venv          Install and load libraries using python3-venv
+  tests         Run all python and documentation tests
+  clean         Delete temporary data
 ```
 
 License
