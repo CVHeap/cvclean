@@ -3,7 +3,7 @@ Sanitization Rules
 
 The ultimate goal of ``CV Clean`` is to remove any information that could
 introduce bias into the scoring process. Although we aim to remove as much
-information as possible, it neither realistic nor sensible to remove
+information as possible, it is neither realistic nor sensible to remove
 everything, especially when an author deliberately shares private details.
 
 This document aims to clarify:
@@ -20,7 +20,7 @@ provides hints about what was removed; in rare cases, content is removed
 without leaving any trace.
 
 The tokens left behind provide context that allows content to be scored,
-without exposing identifying informatio.
+without exposing identifying information.
 
 **Hint Expansions:**
 
@@ -45,7 +45,8 @@ PII and Protected Classes
 -------------------------
 
 **Personally Identifiable Information (PII)** is information that directly
-identifies the author, such as a name or highly specific job title.
+identifies the author, such as a name or highly specific job title (Ex. "US
+President #12" or "Sioux Falls City Treasurer" instead of "City Treasurer").
 **Protected classes** are details that are legally forbidden from playing any
 role in hiring decisions. These removals never include additional hints.
 
@@ -54,15 +55,17 @@ role in hiring decisions. These removals never include additional hints.
   - Names of People and Pets
   - Names of Internal Teams, Departments, and Projects
   - Locations
-  - Internal Team or Department Names
   - Phone Numbers, Mailing/Email/Website Addresses
   - Record Identifiers (Ex. Certificate ID)
+  - Age
   - Sex, Gender
   - Sexual Orientation
   - Health Conditions
-  - Disabilities that describes the author
+  - Disabilities that describe the author
+  - Religion
+  - Race, Ethnicity, National Origin
+  - Parental Status
   - Presentation Titles
-  - Employer-Owned Products
   - Ranking Phrase (Ex. "the nation's largest")
 
 **Removed entirely:**
@@ -71,11 +74,12 @@ role in hiring decisions. These removals never include additional hints.
 
 **Not modified:**
 
-  - Job Titles
+  - Job Titles (Ex. "City Treasurer")
   - Names of Technology, Tools, Vendors
   - Certificates and Credentials
   - Standards, Regulations and Benchmarks
   - Descriptions of Internal Teams, Departments, and Projects
+  - Work that involves a protected class (Ex. serving as a priest)
 
 .. _names:
 
@@ -83,15 +87,15 @@ Organization Names
 ------------------
 
 **Organizations** are given different replacements depending on their
-relationship to the author and get a pseudo-random.
+relationship to the author and get a pseudo-random token.
 
 **Organization Tags:**
 
-  - ``[employer-<N>]``: Location of professional employent
+  - ``[employer-<N>]``: Location of professional employment
 
     - A staffing agency and the client it placed the subject with are both employers
 
-  - ``[altorg-<N>]``: Employeers that fall outside of employment history
+  - ``[altorg-<N>]``: Organizations that fall outside of employment history
 
     - Conference Names
     - Parent or sibling companies where work was not directly performed
@@ -104,13 +108,16 @@ relationship to the author and get a pseudo-random.
 
     - Product redaction is limited to localized sections
 
-**Removed entirely:**
+**Replaced with** ``[pii]``:
 
-  - Any sentence that describes a redacted organization
+  - A self-description specific enough to name the organization (Ex. "the
+    nation's largest not-for-profit long-term healthcare provider")
 
 **Not modified:**
 
   - Third-party tools and software that explain work performed
+  - General descriptions of what an organization does (Ex. "healthcare
+    provider", "telepresence robots")
 
 .. _dates:
 
@@ -124,17 +131,21 @@ including first and last month.
 **Date Tags:**
 
   - ``[date-<decay>]``: a single date
-  - ``[datespan-<#>mo-<decay>]``: a date range
+  - ``[datespan<#>mo-<decay>]``: a date range
 
 **Decay Hints:** ``decay`` is one of:
 
   - ``under5yr``: Ended less than 60 months before current date
   - ``over5yr``: Ended 60 to 119 months before current date
-  - ``over10yr``: Ended 120 months or more current date
+  - ``over10yr``: Ended 120 months or more before current date
 
 **Important Assumptions:**
 
   - Years without a month are read as June (6) of that year
+  - A four-digit number is a date when it is part of a range, follows a month
+    name, follows "in", "since", "until" or "from", sits in an entry heading,
+    or stands alone on a line just under one. Elsewhere it is a number, so
+    "managed 2000 servers" stays a count
 
 .. _numbers:
 
