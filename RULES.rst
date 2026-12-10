@@ -55,18 +55,20 @@ role in hiring decisions. These removals never include additional hints.
   - Names of People and Pets
   - Names of Internal Teams, Departments, and Projects
   - Locations
-  - Phone Numbers, Mailing/Email/Website Addresses
-  - Record Identifiers (Ex. Certificate ID)
-  - Age
-  - Sex, Gender
-  - Sexual Orientation
-  - Health Conditions
-  - Disabilities that describe the author
-  - Religion
-  - Race, Ethnicity, National Origin
-  - Parental Status
   - Presentation Titles
   - Ranking Phrase (Ex. "the nation's largest")
+  - Phone Numbers, Mailing/Email/Website Addresses
+  - Record Identifiers (Ex. Certificate ID)
+  - Protected Classes:
+
+    + Age, Race, Ethnicity, Ancestry, Color, National Origin
+    + Sex, Sexual Orientation, Gender Identity, Gender Expression
+    + Health Conditions, Genetic Information, Pregnancy, Childbirth, and Related Conditions
+    + Disability Status, Disability-Related Information
+    + Religion, Creed
+    + Citizenship / Immigration Status
+    + Marital Status, Familial Status
+    + Military / Veteran Status, Military Service / Uniformed Service
 
 **Removed entirely:**
 
