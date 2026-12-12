@@ -63,11 +63,11 @@ Jack of all trades, *expert of few*, but often better than master of one.
 
 ## Professional Experience
 
-### Utah Broadband, Phoenix, AZ
+### Senior Systems Engineer · October 2024 – Present
 
-*Senior Systems Engineer* · Remote · October 2024 – Present
+**City Broadband**, Phoenix, AZ (Remote)
 
-I joined Utah Broadband as the only Systems Engineer for AireBeam Fiber Internet, a sister company delivering high-speed fixed wireless internet to underserved residential areas. My position covered the breadth of system administration, network engineering, and security compliance needs that are common for Small and Medium Businesses (SMBs).
+I joined City Broadband as the only Systems Engineer for AireBeam Fiber Internet, a sister company delivering high-speed fixed wireless internet to underserved residential areas. My position covered the breadth of system administration, network engineering, and security compliance needs that are common for Small and Medium Businesses (SMBs).
 
 My primary responsibility was to support the Network Engineers, who were ultimately responsible for customer and employee support. This included reviewing RADIUS logs, deciphering MySQL schemas, and writing utilities to automate common networking tasks.
 
@@ -114,9 +114,9 @@ After one year, the only three servers remaining to be migrated were blocked bec
 - Maintained **RADIUS** services used for authenticating network devices and network engineers
 - Configured **host-level firewall**, improving security that enabled a complete network rebuild
 
-### Volkswagen Group of America, Auburn Hills, MI — via TEKsystems
+### Linux Desktop Engineer (Project Contract) · May 2022 – May 2024
 
-*Linux Desktop Engineer (Project Contract)* · Remote · May 2022 – May 2024
+**Volkswagen Group of America**, Auburn Hills, MI — via TEKsystems (Remote)
 
 I was contracted, through TEKsystems, to design and implement a Linux Endpoint for developers who were creating autonomous driving software at Volkswagen Group of America for brands including Volkswagen, Audi, Porsche, Bentley, Lamborghini, and Bugatti.
 
@@ -164,9 +164,9 @@ At the conclusion of this project, documentation and support were handed off to 
 - Automatically revoked **Device Posture Checks** when certain actions were performed, requiring config sync
 - Integrated **antivirus** and **endpoint detection** software, working with Security Team to improve performance
 
-### Basis Technologies, Chicago, IL
+### Database Administrator / Site Reliability Engineer · August 2021 – March 2022
 
-*Database Administrator / Site Reliability Engineer* · Remote · August 2021 – March 2022
+**Basis Technologies**, Chicago, IL (Remote)
 
 I was hired as a Site Reliability Engineer on the Database Operations team to improve the reliability and performance of Big Data infrastructure supporting Advertising Technology. My team was responsible for maintaining high availability of MySQL and Hadoop clusters that processed millions of transactions per minute, requiring sub-millisecond response times and near-perfect uptime.
 
@@ -201,9 +201,9 @@ Using this approach, we were able to maintain non-stop recovery efforts while si
 - Created a **CI/CD pipeline** to automatically test configuration changes before deployment
 - Utilized Pull Requests to create an informal **change control process**, improving cross-team communication
 
-### Limelight Networks, Scottsdale, AZ
+### Systems Engineer · July 2020 – August 2021
 
-*Systems Engineer* · Remote · July 2020 – August 2021
+**Limelight Networks**, Scottsdale, AZ (Remote)
 
 I was brought into Limelight Networks, a Content Delivery Network (CDN) provider, to improve their configuration management system and assist with general system administration tasks.
 
@@ -218,9 +218,9 @@ After a series of organizational restructures, my primary responsibility was to 
 - Reviewed system logs and configuration to identify and report all currently-active service accounts
 - Regularly rotated passwords for all service accounts, ensuring compliance with security policies
 
-### Taos Mountain, San Jose, CA
+### Senior DevOps Engineer (Full-Time Employee / DevOps Consultant) · July 2015 – June 2020
 
-*Senior DevOps Engineer (Full-Time Employee / DevOps Consultant)* · Hybrid · July 2015 – June 2020
+**Taos Mountain**, San Jose, CA (Hybrid)
 
 Consulting company that provided DevOps consulting services to a variety of clients.
 
@@ -230,11 +230,11 @@ Most of my time was spent augmenting internal IT teams with system automation an
 
 - Conducted "Technical Interviews" of fellow consultants as part of regular career growth evaluations
 - Wrote articles for company blog, focusing on safely applying strong security standards
-- Read further for client-specific accomplishments [Juniper Networks, Suitable Technologies, Sony Pictures Entertainment]
+- Read further for client-specific accomplishments (Juniper Networks, Suitable Technologies, Sony Pictures Entertainment)
 
-#### Juniper Networks
+#### FTE Consultant via Taos Mountain · October 2018 – June 2020
 
-*FTE Consultant via Taos Mountain* · Remote · October 2018 – June 2020
+**Juniper Networks** (Remote)
 
 Juniper Networks was a multinational corporation that develops networking products.
 
@@ -262,9 +262,9 @@ Using a cloned VM and careful analysis of logs, I was able to identify several u
 - Wrote a script to search user directories for **insecure SSH keys**, ensuring compliance with security policies
 - Updated key scanning script to support edge cases and **parallel execution**, enabling timely completion of scans
 
-#### Suitable Technologies
+#### FTE Consultant via Taos Mountain · July 2016 – August 2018
 
-*FTE Consultant via Taos Mountain* · Hybrid · July 2016 – August 2018
+**Suitable Technologies** (Hybrid)
 
 Suitable Technologies developed telepresence robots for business and personal use. I replaced another Taos consultant who was not meeting expectations because of my strong understanding of SaltStack and Linux internals, as well as a proven ability to work well with challenging clients.
 
@@ -294,9 +294,9 @@ During that migration, serious performance problems were discovered with authent
 - Designed and implemented an **in-memory cache** to improve authentication performance, preventing DoS
 - Replaced in-memory cache with **Redis**-backed solution, providing redundancy and improved performance
 
-#### Sony Pictures Entertainment
+#### FTE Consultant via Taos Mountain · July 2015 – June 2016
 
-*FTE Consultant via Taos Mountain* · On-Site · July 2015 – June 2016
+**Sony Pictures Entertainment** (On-Site)
 
 Sony Pictures Entertainment is a multinational media and entertainment corporation.
 
@@ -317,9 +317,9 @@ My most significant contribution was reviewing CIS Level 2 benchmarks for Linux 
 - Reviewed **CIS Level 2** benchmarks for Linux servers and implemented every possible recommendation
 - Documented every **policy** change, providing clear justification for any deviations from CIS recommendations
 
-### Good Samaritan Society, Sioux Falls, SD
+### Senior Systems Administrator (SRE) · February 2011 – March 2016
 
-*Senior Systems Administrator (SRE)* · On-Site · February 2011 – March 2016
+**Good Samaritan Society**, Sioux Falls, SD (On-Site)
 
 I was the only Linux Administrator in the nation's largest not-for-profit long-term healthcare provider, supporting over 10,007 employees across more than 300 remote Skilled Nursing Facilities with many more branch facilities.
 
@@ -333,7 +333,7 @@ I was extremely fortunate to work in an environment that encouraged deep learnin
 
 - Introduced to environment by a database server that was days from complete failure
 - Managed server software and hardware for more than 500 Linux servers
-- Assisted with management and troubleshooting of over 200 Windows and 50 AIX servers
+- Assisted with management and troubleshooting of over 2000 Windows and 50 AIX servers
 - Automated server deployment and rebuilt all servers, providing fully configured remote servers
 - Provided life support for over 150 remote servers running in harsh conditions (smoke, flood, etc.)
 - Created a fully automated ESXi deployment system with auto-deployed and encrypted guests
@@ -378,9 +378,9 @@ I was extremely fortunate to work in an environment that encouraged deep learnin
 - Monitored database performance and worked with development teams to optimize queries
 - Worked with database engineer to refine complex queries needed to extract data from a large database
 
-### Kalliki Software, Sioux Falls, SD
+### System Administrator / Website Developer · July 2009 – December 2010
 
-*System Administrator / Website Developer* · On-Site · July 2009 – December 2010
+**Kalliki Software**, Sioux Falls, SD (On-Site)
 
 Ten-person website development start-up company building websites with customer needs ranging from personalized themes to complex document sharing platforms.
 
@@ -419,9 +419,9 @@ I was responsible for all server administration tasks that supported a small dev
 
 - Coordinated with building network engineers, maintaining zone for secure internal development
 
-### Secure Banking Solutions, Madison, SD
+### Application Developer · April 2007 – February 2008
 
-*Application Developer* · On-Site · April 2007 – February 2008
+**Secure Banking Solutions**, Madison, SD (On-Site)
 
 Consulting services for banks, with a focus on **risk assessments** and **penetration tests.**
 

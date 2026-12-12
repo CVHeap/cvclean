@@ -61,8 +61,8 @@ venv() {
 	# Install presidio using pip
 	[ -d .venv ] || python3 -m venv --system-site-packages .venv
 	. .venv/bin/activate
-	[ -d .venv/lib64/python3.14/site-packages/presidio_analyzer ] || \
-		pip install presidio-analyzer
+	[ -d .venv/lib64/python3.*/site-packages/presidio_analyzer ] || \
+		pip install presidio-analyzer 'nameparser>=2'
 	echo 'ACTIVATE USING: source .venv/bin/activate'
 }
 
@@ -82,12 +82,10 @@ tests() {
 
 # Delete binaries and temporary data
 clean() {
-	# Dev things
-	find . -name '*.pyc' \
-		-o -type d -name '__pycache__' \
-		-o -type d -name '.pytest_cache' \
-		-o -type d -name '.venv' \
-		-exec rm -rf {} \;
+	# Python cache directories
+	find . \( -name '__pycache__' -o -name '.pytest_cache' -o -name '.venv' \) -exec rm -rf {} \;
+	# Python cache files
+	find . -name '*.pyc' -exec rm -rf {} \;
 }
 
 

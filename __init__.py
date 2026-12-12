@@ -16,7 +16,7 @@ ALL_FILTERS = [
 ]
 
 
-def apply_filters(blob, current_date = None):
+def apply_filters(blob):
     '''
     Return a text object with all filters applied.
     '''

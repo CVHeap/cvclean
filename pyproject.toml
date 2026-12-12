@@ -14,7 +14,7 @@ authors = [
 requires-python = '>=3.10'
 dependencies = [
     'presidio-analyzer',
-    'nameparser',
+    'nameparser>=2',
     'phonenumbers',
     'python-dateutil',
 ]
@@ -25,6 +25,10 @@ dev = [
     'pylint',
     'pytest',
 ]
+
+# Let the system pylint resolve the libraries installed in the virtualenv
+[tool.pylint.main]
+init-hook = 'import glob, sys; [sys.path.insert(0, p) for p in glob.glob(".venv/lib/python*/site-packages") + glob.glob(".venv/Lib/site-packages")]'
 
 # The project root is the package directory
 [tool.setuptools]

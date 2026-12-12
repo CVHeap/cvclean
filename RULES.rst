@@ -144,6 +144,7 @@ including first and last month.
 **Important Assumptions:**
 
   - Years without a month are read as June (6) of that year
+  - If a range ends before it starts, it is treated as one month
   - A four-digit number is a date when it is part of a range, follows a month
     name, follows "in", "since", "until" or "from", sits in an entry heading,
     or stands alone on a line just under one. Elsewhere it is a number, so
@@ -156,7 +157,8 @@ Versions and Specific Numbers
 
 Software, framework, and other **Version** numbers provide strong age indicators
 and are removed entirely. All other numbers are reduced to two significant
-digits, preserving separators and decimal width.
+digits, rounding halves up and preserving separators and only the decimal places
+needed for those digits.
 
 **Not modified:**
 
