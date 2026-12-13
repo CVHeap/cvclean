@@ -3,7 +3,7 @@ Test Data
 
 **Test Values:**
 
-  - ``Seed Value``: Tests use **1234** as a static seed
+  - ``Seed Value``: Tests use **reset** as a static seed
   - ``Reference Date``: Tests use **01 January 2027**
 
 **Test Documents:**

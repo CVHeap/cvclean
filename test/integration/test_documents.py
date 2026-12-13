@@ -42,11 +42,11 @@ def test_bearimy_variants_consume_identical_ids(mock_date):
     '''
     Ensure Janice and Jeremy inputs yield identical output and PRNG state.
     '''
-    unique_id.seed(1234)
+    unique_id.seed('reset')
     janice = apply_filters(read('bearimy_janice.md'))
     janice_next = unique_id.new(4)
 
-    unique_id.seed(1234)
+    unique_id.seed('reset')
     jeremy = apply_filters(read('bearimy_jeremy.md'))
     jeremy_next = unique_id.new(4)
 

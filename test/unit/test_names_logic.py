@@ -86,8 +86,7 @@ def test_ids_follow_seed():
     '''
     Check the same employer's ID with a second seed.
     '''
-    # The test data README uses 1234 as the seed.
-    unique_id.seed(1234)
+    unique_id.seed('reset')
     result = filters.names.apply(
         'Worked at Tarvell Logistics as a dispatcher.')
     assert result == 'Worked at [employer-7Ba4] as a dispatcher.'
